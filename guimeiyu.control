@@ -1,0 +1,6 @@
+comment = 'guimeiyu (櫻花鉤吻鮭): PostgreSQL Unicode/CJK fuzzy matching & Taiwan master-data normalization/dedup extension'
+default_version = '@CARGO_VERSION@'
+module_pathname = '$libdir/guimeiyu'
+relocatable = false
+superuser = true
+trusted = true
